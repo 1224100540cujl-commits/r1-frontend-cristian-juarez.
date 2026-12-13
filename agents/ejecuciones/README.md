@@ -19,9 +19,9 @@ No conservé el texto literal que escribí en OpenCode. La frase entre comillas 
 | Parte | Archivos |
 | --- | --- |
 | Navegación, resumen, historial, lotes y muestra de ejemplo | `src/App.jsx`, `src/App.css` |
-| Captura con cámara, video e imagen, conexión con API y retroalimentación | `src/CapturePanel.jsx`, `src/CapturePanel.css` |
+| Captura con cámara, video e imagen, muestras locales y retroalimentación DEMO | `src/CapturePanel.jsx`, `src/CapturePanel.css`, `src/demoData.js` |
 | Estilos generales | `src/index.css` |
 
 ## Comprobación
 
-Comprobé que el frontend abre y funciona. La prueba de cámara e inferencia en vivo depende del backend del equipo y se revisará con ellos. No guardé una transcripción ni capturas de la ejecución de OpenCode.
+Comprobé que el frontend abre y funciona. La cámara muestra una vista previa; las cajas y resultados son simulados y están marcados como DEMO. No guardé una transcripción ni capturas de la ejecución de OpenCode.
